@@ -1,0 +1,104 @@
+[
+  {
+    "op": "DECL",
+    "arg1": "a",
+    "arg2": "-",
+    "result": "-"
+  },
+  {
+    "op": "DECL",
+    "arg1": "b",
+    "arg2": "-",
+    "result": "-"
+  },
+  {
+    "op": "DECL",
+    "arg1": "c",
+    "arg2": "-",
+    "result": "-"
+  },
+  {
+    "op": "DECL",
+    "arg1": "d",
+    "arg2": "-",
+    "result": "-"
+  },
+  {
+    "op": "=",
+    "arg1": "5",
+    "arg2": "-",
+    "result": "a"
+  },
+  {
+    "op": "=",
+    "arg1": "10",
+    "arg2": "-",
+    "result": "b"
+  },
+  {
+    "op": "*",
+    "arg1": "b",
+    "arg2": "1",
+    "result": "t1"
+  },
+  {
+    "op": "+",
+    "arg1": "a",
+    "arg2": "t1",
+    "result": "t2"
+  },
+  {
+    "op": "=",
+    "arg1": "t2",
+    "arg2": "-",
+    "result": "c"
+  },
+  {
+    "op": "+",
+    "arg1": "c",
+    "arg2": "0",
+    "result": "t3"
+  },
+  {
+    "op": "=",
+    "arg1": "t3",
+    "arg2": "-",
+    "result": "d"
+  },
+  {
+    "op": ">",
+    "arg1": "d",
+    "arg2": "20",
+    "result": "t4"
+  },
+  {
+    "op": "ifFalse",
+    "arg1": "t4",
+    "arg2": "-",
+    "result": "L1"
+  },
+  {
+    "op": "-",
+    "arg1": "d",
+    "arg2": "0",
+    "result": "t5"
+  },
+  {
+    "op": "=",
+    "arg1": "t5",
+    "arg2": "-",
+    "result": "d"
+  },
+  {
+    "op": "LABEL",
+    "arg1": "L1",
+    "arg2": "-",
+    "result": "-"
+  },
+  {
+    "op": "PRINT",
+    "arg1": "d",
+    "arg2": "-",
+    "result": "-"
+  }
+]
